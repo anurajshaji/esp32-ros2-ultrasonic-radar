@@ -1,0 +1,18 @@
+# ROS 2 build files
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# Ubuntu files
+.DS_Store
+
+# Environment files
+.env
