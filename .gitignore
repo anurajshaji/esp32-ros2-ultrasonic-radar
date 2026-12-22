@@ -16,3 +16,9 @@ __pycache__/
 
 # Environment files
 .env
+**/build/
+**/install/
+**/log/
+**/__pycache__/
+*.pyc
+.vscode/
